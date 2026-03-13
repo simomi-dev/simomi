@@ -1,0 +1,13 @@
+# Python files and artifacts
+*.py
+*.pyc
+__pycache__/
+
+# Mac/Windows hidden files
+.DS_Store
+Thumbs.db
+
+# Other potentially generated files or IDE configs
+.vscode/
+.idea/
+.env
